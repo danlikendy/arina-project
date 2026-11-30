@@ -207,7 +207,15 @@ body.menu-open .nav-cta {
   overflow: hidden;
 }
 
-.hero img {
+.hero-media {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -978,6 +986,10 @@ body.is-viewing .work-rail { visibility: hidden; }
     text-shadow:
       0 0 18px rgba(14, 11, 10, 0.85),
       0 2px 10px rgba(14, 11, 10, 0.75);
+  }
+
+  .hero-media img {
+    object-position: 44% 18%;
   }
 
   .hero-grid,
